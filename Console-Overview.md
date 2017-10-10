@@ -6,7 +6,7 @@ The URL format for the console is as follows:
 
 | Field | Description |
 |-------|-------------|
-| docker host | The IP address or host name that the OpenDXL Console is running on. |
+| console host | The IP address or host name that the OpenDXL Console is running on. |
 | console port | The port for the OpenDXL Console (The default is 8443). |
 
 See the following Wiki pages for details on the console:
