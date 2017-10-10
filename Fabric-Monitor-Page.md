@@ -14,6 +14,10 @@ Clicking on an individual request topic will populate the [Send Message](#send-m
 
 The "Send Message" portion (upper-right) of the fabric monitor contains a form that is used to publish messages to the DXL fabric. The "Type" field can be used to select the type message to send (request or event). The "Topic" field is used to specify the topic to publish the message on. The "Payload" field is used to specify the information to send as part of the message. Clicking the "Send Message" button will publish the message to the fabric.
 
+### Subscriptions
+
+The "Subscriptions" portion (lower-left) is used to subscribe to event topics on the DXL fabric. Clicking the "Add" button will add a new subscription entry into the table and allow for entering the topic to subscribe to.
+
 ### Received Messages
 
 The "Received Messages" table (lower-right) displays messages that have been received from the DXL fabric. These messages can be responses to request messages that have been sent via the [Send Message](#send-message) form as well as events that have been subscribed to via the [Subscriptions](#subscriptions) portion of the display. 
