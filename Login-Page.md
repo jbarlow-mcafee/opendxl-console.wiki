@@ -9,4 +9,4 @@ The default login credentials are as follows:
 | username | `admin`     |
 | password  | `password`  | 
 
-See the [dxlconsole.conf](Configuration-and-Logging#dxlconsoleconf) file for details on changing the user name and password.
+See the [dxlconsole.conf](https://opendxl.github.io/opendxl-console/pydoc/configuration.html#opendxl-console-dxlconsole-config) file for details on changing the user name and password.
