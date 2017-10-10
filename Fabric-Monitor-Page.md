@@ -6,6 +6,8 @@ The fabric monitor screen is broken into four distinct sections which are detail
 
 ### Services
 
-The services portion (upper-left) of the fabric monitor displays DXL services that are currently available on the DXL fabric. Double-clicking on a service will display details about the service. Expanding a service displays all of the request topics that are associated with the service. Clicking on an individual request topic will populate the [Send Message](#send-message) portion of the fabric monitor display.
+The "Services" portion (upper-left) of the fabric monitor displays DXL services that are currently available on the DXL fabric. Double-clicking on a service will display details about the service. Expanding a service displays all of the request topics that are associated with the service. Clicking on an individual request topic will populate the [Send Message](#send-message) portion of the fabric monitor display.
 
 ### Send Message
+
+The "Send Message" portion (upper-right) of the fabric monitor contains a form that is used to publish messages to the DXL fabric. The "Type" field can be used to select the type message to send (request or event). The "Topic" field is used to specify the topic to publish the message on. The "Payload" contains the information to send as part of the message. Clicking the "Send Message" button will publish the message to the fabric.
