@@ -1,6 +1,6 @@
 [[Home]]
  
-**OpenDXL COnsole**
+**OpenDXL Console**
 
 * [[Overview]]
 * [[Prerequisites]]
