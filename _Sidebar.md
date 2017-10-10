@@ -7,6 +7,12 @@
 * [Latest Release](https://github.com/opendxl/opendxl-console/releases/latest)
 * [[FAQ]]
 
+**Console**
+
+* [Overview](Console-Overview)
+* [[Login Page]]
+* [[Fabric Monitor Page]]
+
 **Documentation**
 
   * [Release Documentation](https://opendxl.github.io/opendxl-console/pydoc) 
