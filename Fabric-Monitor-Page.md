@@ -10,4 +10,4 @@ The "Services" portion (upper-left) of the fabric monitor displays DXL services 
 
 ### Send Message
 
-The "Send Message" portion (upper-right) of the fabric monitor contains a form that is used to publish messages to the DXL fabric. The "Type" field can be used to select the type message to send (request or event). The "Topic" field is used to specify the topic to publish the message on. The "Payload" contains the information to send as part of the message. Clicking the "Send Message" button will publish the message to the fabric.
+The "Send Message" portion (upper-right) of the fabric monitor contains a form that is used to publish messages to the DXL fabric. The "Type" field can be used to select the type message to send (request or event). The "Topic" field is used to specify the topic to publish the message on. The "Payload" field is used to specify the information to send as part of the message. Clicking the "Send Message" button will publish the message to the fabric.
