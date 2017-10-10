@@ -6,7 +6,9 @@ The fabric monitor screen is broken into four distinct sections which are detail
 
 ### Services
 
-The "Services" portion (upper-left) of the fabric monitor displays DXL services that are currently available on the DXL fabric. Double-clicking on a service will display details about the service. Expanding a service displays all of the request topics that are associated with the service. Clicking on an individual request topic will populate the [Send Message](#send-message) portion of the fabric monitor display.
+The "Services" portion (upper-left) of the fabric monitor displays DXL services that are currently available on the DXL fabric. Double-clicking on a service will display details about the service. Expanding a service displays all of the request topics that are associated with the service. 
+
+Clicking on an individual request topic will populate the [Send Message](#send-message) portion of the fabric monitor display.
 
 ### Send Message
 
@@ -14,4 +16,4 @@ The "Send Message" portion (upper-right) of the fabric monitor contains a form t
 
 ### Received Messages
 
-The "Received Messages" table (lower-right) displays messages that have been received from the DXL fabric. These messages can be responses to request messages that have been sent via the [Send Message](#send-message) form as well as events that have been subscribed to via the [Subscriptions](#subscriptions) portion of the display.
+The "Received Messages" table (lower-right) displays messages that have been received from the DXL fabric. These messages can be responses to request messages that have been sent via the [Send Message](#send-message) form as well as events that have been subscribed to via the [Subscriptions](#subscriptions) portion of the display. Double-clicking on an individual message will display details about the message. The "Filter by Type" toggle buttons can be used to filter the types of messages that are displayed in the table (events, responses, or errors).
