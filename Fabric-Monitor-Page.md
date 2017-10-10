@@ -16,7 +16,7 @@ The "Send Message" portion (upper-right) of the fabric monitor contains a form t
 
 ### Subscriptions
 
-The "Subscriptions" portion (lower-left) is used to subscribe to event topics on the DXL fabric. Clicking the "Add" button will add a new subscription entry into the table and allow for entering the topic to subscribe to.
+The "Subscriptions" portion (lower-left) is used to subscribe to event topics on the DXL fabric. Clicking the "Add" button will add a new subscription entry into the table below and prompt for the topic to subscribe to. The "Minus" button to the right of each topic in the table can be used to remove the subscription.
 
 ### Received Messages
 
