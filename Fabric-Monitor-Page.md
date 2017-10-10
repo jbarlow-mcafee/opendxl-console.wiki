@@ -1,6 +1,6 @@
 The...
 
-<img src="images/fabricmonitor.png" alt="" width="700px" height="515px">
+<a href="images/fabricmonitor.png"><img src="images/fabricmonitor.png" alt="" width="700px" height="515px"></a>
 
 The default login credentials are as follows:
 
