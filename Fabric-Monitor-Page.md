@@ -16,4 +16,6 @@ The "Send Message" portion (upper-right) of the fabric monitor contains a form t
 
 ### Received Messages
 
-The "Received Messages" table (lower-right) displays messages that have been received from the DXL fabric. These messages can be responses to request messages that have been sent via the [Send Message](#send-message) form as well as events that have been subscribed to via the [Subscriptions](#subscriptions) portion of the display. Double-clicking on an individual message will display details about the message. The "Filter by Type" toggle buttons can be used to filter the types of messages that are displayed in the table (events, responses, or errors).
+The "Received Messages" table (lower-right) displays messages that have been received from the DXL fabric. These messages can be responses to request messages that have been sent via the [Send Message](#send-message) form as well as events that have been subscribed to via the [Subscriptions](#subscriptions) portion of the display. 
+
+Double-clicking on an individual message will display details about the message. The "Filter by Type" toggle buttons can be used to filter the types of messages that are displayed in the table (events, responses, or errors).
