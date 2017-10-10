@@ -5,3 +5,7 @@ The "Fabric Monitor" module enables the invocation of DXL services and sending/r
 The fabric monitor screen is broken into four distinct sections which are detailed below.
 
 ### Services
+
+The services portion of the fabric monitor displays DXL services that are currently available on the DXL fabric. Double-clicking on a service will display details about the service. Expanding a service displays all of the request topics that are associated with the service. Clicking on an individual request topic will populate the Send Message portion of the fabric monitor display.
+
+### Send Message
