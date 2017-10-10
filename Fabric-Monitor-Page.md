@@ -2,11 +2,6 @@ The "Fabric Monitor" module enables the invocation of DXL services and sending/r
 
 <a href="images/fabricmonitor.png"><img src="images/fabricmonitor.png" alt="" width="700px" height="515px"></a>
 
-The default login credentials are as follows:
+The fabric monitor screen is broken into four distinct sections which are detailed below.
 
-| Field     | Value       |
-|-----------|-------------|
-| username | `admin`     |
-| password  | `password`  | 
-
-See the [dxlconsole.conf](Configuration-and-Logging#dxlconsoleconf) file for details on changing the user name and password.
+### Services
