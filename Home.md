@@ -1,4 +1,4 @@
-# OpenDXL Consle
+# OpenDXL Console
 
 See the navigation bar on the right for installation, configuration, and usage instructions for the OpenDXL Console.
 
